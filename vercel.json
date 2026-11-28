@@ -1,8 +1,6 @@
 {
   "version": 2,
   "framework": null,
-  "outputDirectory": "public",
-  "buildCommand": null,
   "functions": {
     "api/**/*.js": {
       "runtime": "nodejs20.x"

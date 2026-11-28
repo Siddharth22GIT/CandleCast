@@ -1,5 +1,6 @@
 backend/
 server/
+public/
 *.py
 *.pkl
 *.ipynb

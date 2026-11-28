@@ -1,15 +1,5 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "index.js",
-      "use": "@vercel/node",
-      "config": {
-        "includeFiles": ["public/**", "api/**"]
-      }
-    }
-  ],
-  "routes": [
-    { "src": "/(.*)", "dest": "/index.js" }
-  ]
+  "buildCommand": "node build.js",
+  "installCommand": "npm install",
+  "framework": null
 }

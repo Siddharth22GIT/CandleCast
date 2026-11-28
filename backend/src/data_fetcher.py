@@ -4,7 +4,7 @@ import numpy as np
 
 BASE_URL = "https://api.coingecko.com/api/v3"
 
-def get_market_data(coin_id="bitcoin", days=30):
+def get_market_data(coin_id="bitcoin", days=60):
     url = f"{BASE_URL}/coins/{coin_id}/market_chart"
     params = {
         "vs_currency": "usd",
@@ -39,8 +39,8 @@ def compute_features(df):
     delta = df["price"].diff()
     gain = (delta.where(delta > 0, 0)).rolling(14).mean()
     loss = (-delta.where(delta < 0, 0)).rolling(14).mean()
-    rs = gain / loss
-    df["rsi"] = 100 - (100 / (1 + rs))
+    rs = gain / loss.replace(0, np.nan)
+    df["rsi"] = (100 - (100 / (1 + rs))).fillna(100.0)
 
     # MACD
     ema12 = df["price"].ewm(span=12).mean()

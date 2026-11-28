@@ -1,5 +1,6 @@
 backend/
 server/
+public/
 *.py
 *.pkl
 *.ipynb
@@ -7,3 +8,4 @@ __pycache__/
 *.pyc
 .env
 node_modules/
+frontend/

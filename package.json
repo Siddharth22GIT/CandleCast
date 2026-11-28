@@ -1,11 +1,11 @@
 {
   "name": "candlecast",
   "version": "2.0.0",
-  "description": "CandleCast — AI & XGBoost Crypto Signal Predictor (Vercel-ready)",
-  "main": "server/server.js",
+  "description": "CandleCast — AI & XGBoost Crypto Signal Predictor",
   "scripts": {
     "start": "node server/server.js",
-    "dev": "node server/server.js"
+    "dev": "node server/server.js",
+    "build": "echo 'No build step required'"
   },
   "engines": {
     "node": ">=18.0.0"

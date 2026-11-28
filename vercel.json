@@ -1,32 +1,6 @@
 {
-  "version": 2,
-  "builds": [
-    { "src": "index.html", "use": "@vercel/static" },
-    { "src": "styles.css", "use": "@vercel/static" },
-    { "src": "app.js", "use": "@vercel/static" },
-    { "src": "predictions.js", "use": "@vercel/static" },
-    { "src": "api/**/*.js", "use": "@vercel/node" }
-  ],
-  "routes": [
-    {
-      "src": "/api/price/([^/]+)",
-      "dest": "/api/price?coin=$1"
-    },
-    {
-      "src": "/api/chart/([^/]+)",
-      "dest": "/api/chart?coin=$1"
-    },
-    {
-      "src": "/api/(.*)",
-      "dest": "/api/$1"
-    },
-    {
-      "src": "/(styles\\.css|app\\.js|predictions\\.js)",
-      "dest": "/$1"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/index.html"
-    }
+  "rewrites": [
+    { "source": "/api/price/:coin", "destination": "/api/price?coin=:coin" },
+    { "source": "/api/chart/:coin", "destination": "/api/chart?coin=:coin" }
   ]
 }

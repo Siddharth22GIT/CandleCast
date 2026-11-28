@@ -1,6 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/price/:coin", "destination": "/api/price?coin=:coin" },
-    { "source": "/api/chart/:coin", "destination": "/api/chart?coin=:coin" }
+    { "source": "/(.*)", "destination": "/api/index" }
   ]
 }

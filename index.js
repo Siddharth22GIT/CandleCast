@@ -16,9 +16,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Use process.cwd() so this works both locally and on Vercel
-// (where __dirname may differ from the bundle root)
-const PUBLIC = path.join(process.cwd(), "public");
+// __dirname is always the directory of index.js — correct in both local and Vercel bundle
+const PUBLIC = path.join(__dirname, "public");
 app.use(express.static(PUBLIC));
 
 function wrap(h) {

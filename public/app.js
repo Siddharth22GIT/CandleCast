@@ -654,6 +654,10 @@ function initRealisticBitcoin() {
   }
   resize();
   window.addEventListener('resize', resize);
+  // ResizeObserver ensures Bitcoin canvas redraws when CSS layout changes stage size (mobile)
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => resize()).observe(stage);
+  }
 
   // Procedural high-res coin face texture (diffuse + bump)
   function createFaceTextures() {

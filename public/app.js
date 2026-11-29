@@ -767,7 +767,7 @@ function initRealisticBitcoin() {
     [dCtx, bCtx].forEach((ctx, idx) => {
       ctx.save();
       ctx.translate(cx, cy);
-      ctx.rotate(0.18);
+      ctx.rotate(0); // upright ₿ symbol
       ctx.font = '900 410px "Plus Jakarta Sans", Arial, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';

@@ -834,7 +834,7 @@ function initRealisticBitcoin() {
   const coinGeo = new THREE.CylinderGeometry(1.75, 1.75, 0.24, 96, 1, false);
   const coin = new THREE.Mesh(coinGeo, [edgeMat, faceMat, faceMat]);
   coin.rotation.x = Math.PI / 2;
-  coin.rotation.z = -0.15;
+  // rotation.z intentionally 0 — keeps coin perfectly upright
 
   const coinGroup = new THREE.Group();
   coinGroup.add(coin);
@@ -881,7 +881,7 @@ function initRealisticBitcoin() {
       coinGroup.rotation.y += velY;
     }
     coinGroup.position.y = Math.sin(t) * 0.08;
-    coinGroup.rotation.x = Math.sin(t * 0.6) * 0.08;
+    // No rotation.x wobble — keeps coin face-on and upright
     warmSpec.position.x = Math.cos(t * 0.7) * 3.5;
     renderer.render(scene, camera);
   }
@@ -892,6 +892,7 @@ function initRealisticBitcoin() {
 renderHeroStats();
 renderList();
 initRealisticBitcoin();
-if (PREDICTIONS.BTC) {
+// Only auto-select BTC on desktop (wide screens); on mobile the user starts on the home screen
+if (PREDICTIONS.BTC && window.innerWidth > 640) {
   setTimeout(() => selectCoin('BTC'), 60);
 }

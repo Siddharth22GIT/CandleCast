@@ -838,6 +838,7 @@ function initRealisticBitcoin() {
 
   const coinGroup = new THREE.Group();
   coinGroup.add(coin);
+  coinGroup.rotation.y = -Math.PI / 4; // start rotated 45° to the left
   scene.add(coinGroup);
 
   // Studio 3-point + blue rim lighting

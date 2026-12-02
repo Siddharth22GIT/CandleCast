@@ -767,7 +767,7 @@ function initRealisticBitcoin() {
     [dCtx, bCtx].forEach((ctx, idx) => {
       ctx.save();
       ctx.translate(cx, cy);
-      ctx.rotate(Math.PI / 2); // compensate for CylinderGeometry cap UV -90deg orientation so ₿ is upright
+      ctx.rotate(-Math.PI / 2); // compensate for CylinderGeometry cap UV orientation so ₿ faces right & upright
       ctx.font = '900 410px "Plus Jakarta Sans", Arial, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';

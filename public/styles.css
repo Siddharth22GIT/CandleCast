@@ -902,68 +902,11 @@ body {
   .footer { padding: 32px 0; }
   .footer-grid { gap: 20px; }
 
-  /* Modal: full-screen on mobile */
-  .modal-overlay { padding: 0; align-items: flex-end; }
+  /* Modal: centered on mobile */
+  .modal-overlay { padding: 16px; align-items: center; justify-content: center; }
   .modal {
-    border-radius: 20px 20px 0 0;
-    max-height: 92vh;
-    width: 100%;
-  }
-  .input-grid { grid-template-columns: 1fr; gap: 10px; }
-  .report-hero { grid-template-columns: 1fr; }
-  .report-section-grid { grid-template-columns: 1fr; }
-  .target-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .target-value { font-size: 13px; }
-}
-
-/* ═══════════════════════════════════════════════════════
-   RESPONSIVE — SMALL MOBILE (≤ 390px)
-═══════════════════════════════════════════════════════ */
-@media (max-width: 390px) {
-  .hero-title { font-size: 26px; }
-  .kpi-grid { grid-template-columns: 1fr 1fr; }
-  .target-grid { grid-template-columns: 1fr; }
-  .btc-3d-stage { max-width: 260px; }
-  .nav-actions { gap: 6px; }
-  .btn-outline { display: none; } /* Hide explore btn on tiny screens, keep AI Engine */
-}
-  }
-
-  /* Metrics inside right panel: 2-col grid */
-  .metrics-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .indicators-row { grid-template-columns: 1fr; gap: 10px; }
-
-  /* Detail header stacks on mobile */
-  .detail-header { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .detail-actions { justify-content: flex-start; }
-  .detail-name { font-size: 22px; }
-  .big-signal { font-size: 24px; }
-  .detail-signal { text-align: left; }
-
-  /* Steps */
-  .steps-section { padding: 24px 0 48px; }
-  .steps-grid { gap: 12px; }
-  .step-card { padding: 22px 18px; }
-
-  /* Compare table: allow horizontal scroll */
-  .compare-table-wrap { border-radius: 10px; }
-  .compare-table th, .compare-table td { padding: 12px 14px; font-size: 12px; }
-
-  /* CTA */
-  .cta-banner { padding: 36px 0; }
-  .cta-title { font-size: clamp(24px, 7vw, 32px); }
-  .cta-right p { font-size: 14px; }
-  .btn-white { width: 100%; text-align: center; }
-
-  /* Footer */
-  .footer { padding: 32px 0; }
-  .footer-grid { gap: 20px; }
-
-  /* Modal: full-screen on mobile */
-  .modal-overlay { padding: 0; align-items: flex-end; }
-  .modal {
-    border-radius: 20px 20px 0 0;
-    max-height: 92vh;
+    border-radius: 18px;
+    max-height: 90vh;
     width: 100%;
   }
   .input-grid { grid-template-columns: 1fr; gap: 10px; }
